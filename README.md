@@ -17,8 +17,16 @@ This repository contains the **anonymous implementation** of a method proposed i
 ├── runner.py               # Entry point for training and evaluation
 ├── algos/
 │   └── CMA/                # Core algorithm implementation (attention modules, MARL, etc.)
-    └── ...
+│   └── ...
 ├── onpolicy/               # Utility functions and shared training components
+├── dataset/                # Datasets and traffic generation scripts for experiments
+│   ├── actual_workload.npy # The constructed actual workload data
+│   ├── access_data.npy     # The access patterns of the workload
+│   └── Injection.java      # Gatling script used to send traffic
+└── helper/                 # Contains helper classes for real-world system interaction
+├── kubernetes_helper.py # Implements the logic to translate scaling actions into kubectl commands
+├── query_helper.py      # Implements the logic to query and parse metrics from a Prometheus server
+└── util.py              # Provides utilities for analyzing system state from various sources
 ```
 ---
 ## 🔌 Environment Integration
