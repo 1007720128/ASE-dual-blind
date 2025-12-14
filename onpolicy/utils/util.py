@@ -7,6 +7,8 @@ from torch import Tensor
 def check(input) -> Tensor:
     if type(input) == np.ndarray:
         return torch.from_numpy(input)
+    else:
+        return input
 
 
 def get_grad_norm(it) -> float:
